@@ -1,0 +1,27 @@
+{
+ "time": "2026-12-01T05:14:30.249811+00:00",
+ "mode": "exit",
+ "state": "OK",
+ "equity": 98060.77,
+ "market_open": false,
+ "next_open": "2026-12-01T09:30:00-05:00",
+ "next_close": "2026-12-01T16:00:00-05:00",
+ "drop_pct": 1.5,
+ "universe": 30,
+ "max_positions": 5,
+ "risk_pct": 10.0,
+ "signals": [],
+ "queued": [],
+ "exits": [],
+ "open_positions": [
+  {
+   "symbol": "BTCUSD",
+   "qty": "0.1716492",
+   "entry": 60169.78,
+   "price": 60500.2,
+   "pnl": 56.72,
+   "pct": 0.55
+  }
+ ],
+ "open_orders": 0
+}
