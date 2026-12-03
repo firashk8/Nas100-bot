@@ -1,5 +1,5 @@
 {
- "time": "2026-12-03T20:28:36.330485+00:00",
+ "time": "2026-12-03T20:29:31.120729+00:00",
  "state": "ERROR",
  "error": "POST https://paper-api.alpaca.markets/v2/orders -> 403 {\"code\":40310000,\"existing_order_id\":\"47df5935-623c-4ac2-a9b0-0bfd82d380c5\",\"message\":\"potential wash trade detected. use complex orders\",\"reject_reason\":\"opposite side market/stop order exists\"}",
  "symbol": "BTC/USD",
@@ -22,6 +22,6 @@
  "basket_stop_pct": 0.0,
  "grid_step_pct": 0.05,
  "take_profit_pct": 0.08,
- "seconds_left": 6649,
+ "seconds_left": 6594,
  "legs": []
 }
