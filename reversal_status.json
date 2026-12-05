@@ -1,8 +1,8 @@
 {
- "time": "2026-12-04T22:13:34.963645+00:00",
- "mode": "exit",
+ "time": "2026-12-05T03:43:33.464660+00:00",
+ "mode": "scan",
  "state": "OK",
- "equity": 91986.15,
+ "equity": 86618.62,
  "market_open": false,
  "next_open": "2026-12-07T09:30:00-05:00",
  "next_close": "2026-12-07T16:00:00-05:00",
@@ -10,18 +10,142 @@
  "universe": 30,
  "max_positions": 5,
  "risk_pct": 10.0,
- "signals": [],
- "queued": [],
+ "signals": [
+  {
+   "symbol": "COIN",
+   "date": "2026-12-04",
+   "open": 95.39,
+   "close": 91.32,
+   "drop_pct": -4.26
+  },
+  {
+   "symbol": "NFLX",
+   "date": "2026-12-04",
+   "open": 60.01,
+   "close": 57.98,
+   "drop_pct": -3.37
+  },
+  {
+   "symbol": "AVGO",
+   "date": "2026-12-04",
+   "open": 328.02,
+   "close": 317.05,
+   "drop_pct": -3.35
+  },
+  {
+   "symbol": "AMD",
+   "date": "2026-12-04",
+   "open": 465.2,
+   "close": 450.68,
+   "drop_pct": -3.12
+  },
+  {
+   "symbol": "BA",
+   "date": "2026-12-04",
+   "open": 173.57,
+   "close": 169.46,
+   "drop_pct": -2.37
+  },
+  {
+   "symbol": "INTC",
+   "date": "2026-12-04",
+   "open": 59.79,
+   "close": 58.45,
+   "drop_pct": -2.24
+  },
+  {
+   "symbol": "TSLA",
+   "date": "2026-12-04",
+   "open": 419.42,
+   "close": 410.61,
+   "drop_pct": -2.1
+  },
+  {
+   "symbol": "MSFT",
+   "date": "2026-12-04",
+   "open": 458.16,
+   "close": 450.2,
+   "drop_pct": -1.74
+  },
+  {
+   "symbol": "ARKK",
+   "date": "2026-12-04",
+   "open": 73.2,
+   "close": 71.96,
+   "drop_pct": -1.7
+  },
+  {
+   "symbol": "CRM",
+   "date": "2026-12-04",
+   "open": 182.86,
+   "close": 180.0,
+   "drop_pct": -1.56
+  },
+  {
+   "symbol": "UBER",
+   "date": "2026-12-04",
+   "open": 65.56,
+   "close": 64.57,
+   "drop_pct": -1.52
+  }
+ ],
+ "queued": [
+  {
+   "symbol": "COIN",
+   "date": "2026-12-04",
+   "open": 95.39,
+   "close": 91.32,
+   "drop_pct": -4.26,
+   "qty": 94,
+   "order": "522fa455-7719-4591-9c83-9ebc4ef854a9"
+  },
+  {
+   "symbol": "NFLX",
+   "date": "2026-12-04",
+   "open": 60.01,
+   "close": 57.98,
+   "drop_pct": -3.37,
+   "qty": 149,
+   "order": "3dcd883b-c869-4af8-a985-e7a6f0c09873"
+  },
+  {
+   "symbol": "AVGO",
+   "date": "2026-12-04",
+   "open": 328.02,
+   "close": 317.05,
+   "drop_pct": -3.35,
+   "qty": 27,
+   "order": "a47c471b-066c-45b8-a07f-b212f26831c8"
+  },
+  {
+   "symbol": "AMD",
+   "date": "2026-12-04",
+   "open": 465.2,
+   "close": 450.68,
+   "drop_pct": -3.12,
+   "qty": 19,
+   "order": "a1bc997e-fb4b-49b0-9ded-72867c38ee8c"
+  },
+  {
+   "symbol": "BA",
+   "date": "2026-12-04",
+   "open": 173.57,
+   "close": 169.46,
+   "drop_pct": -2.37,
+   "qty": 51,
+   "order": "52364565-aabe-4dd3-9e65-44d492280d46"
+  }
+ ],
  "exits": [],
  "open_positions": [
   {
    "symbol": "BTCUSD",
-   "qty": "0.179078364",
-   "entry": 50744.64,
-   "price": 48405.63,
-   "pnl": -418.87,
-   "pct": -4.61
+   "qty": "0.10737749",
+   "entry": 44213.46,
+   "price": 43938.59,
+   "pnl": -29.52,
+   "pct": -0.62
   }
  ],
- "open_orders": 0
+ "open_orders": 5
 }
