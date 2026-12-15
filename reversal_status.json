@@ -1,40 +1,77 @@
 {
- "time": "2026-12-15T11:45:19.843650+00:00",
- "mode": "exit",
+ "time": "2026-12-15T16:08:34.229695+00:00",
+ "mode": "scan",
  "state": "OK",
- "equity": 83727.92,
- "market_open": false,
- "next_open": "2026-12-15T09:30:00-05:00",
+ "equity": 82497.98,
+ "market_open": true,
+ "next_open": "2026-12-16T09:30:00-05:00",
  "next_close": "2026-12-15T16:00:00-05:00",
  "drop_pct": 1.5,
  "universe": 30,
  "max_positions": 5,
  "risk_pct": 10.0,
- "signals": [],
- "queued": [],
- "exits": [
+ "signals": [
   {
-   "symbol": "BA",
-   "qty": 2,
-   "unrealized": -30.76
+   "symbol": "COIN",
+   "date": "2026-12-15",
+   "open": 94.25,
+   "close": 90.97,
+   "drop_pct": -3.48
+  },
+  {
+   "symbol": "UBER",
+   "date": "2026-12-15",
+   "open": 60.48,
+   "close": 58.62,
+   "drop_pct": -3.08
+  },
+  {
+   "symbol": "ADBE",
+   "date": "2026-12-15",
+   "open": 203.16,
+   "close": 198.5,
+   "drop_pct": -2.29
+  },
+  {
+   "symbol": "NFLX",
+   "date": "2026-12-15",
+   "open": 59.44,
+   "close": 58.3,
+   "drop_pct": -1.92
+  },
+  {
+   "symbol": "CRM",
+   "date": "2026-12-15",
+   "open": 165.26,
+   "close": 162.21,
+   "drop_pct": -1.85
+  },
+  {
+   "symbol": "TSLA",
+   "date": "2026-12-15",
+   "open": 375.81,
+   "close": 369.12,
+   "drop_pct": -1.78
   }
  ],
+ "queued": [],
+ "exits": [],
  "open_positions": [
   {
    "symbol": "BA",
    "qty": "2",
    "entry": 167.0,
-   "price": 151.62,
-   "pnl": -30.76,
-   "pct": -9.21
+   "price": 151.55,
+   "pnl": -30.9,
+   "pct": -9.25
   },
   {
    "symbol": "BTCUSD",
-   "qty": "0.167838621",
-   "entry": 47021.24,
-   "price": 45356.87,
-   "pnl": -279.35,
-   "pct": -3.54
+   "qty": "0.168904918",
+   "entry": 44989.41,
+   "price": 44886.3,
+   "pnl": -17.42,
+   "pct": -0.23
   }
  ],
  "open_orders": 1
