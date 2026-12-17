@@ -1,8 +1,8 @@
 {
- "time": "2026-12-16T22:25:07.963033+00:00",
- "mode": "exit",
+ "time": "2026-12-17T02:38:55.514613+00:00",
+ "mode": "scan",
  "state": "OK",
- "equity": 81232.52,
+ "equity": 80588.22,
  "market_open": false,
  "next_open": "2026-12-17T09:30:00-05:00",
  "next_close": "2026-12-17T16:00:00-05:00",
@@ -10,26 +10,60 @@
  "universe": 30,
  "max_positions": 5,
  "risk_pct": 10.0,
- "signals": [],
- "queued": [],
+ "signals": [
+  {
+   "symbol": "TSLA",
+   "date": "2026-12-16",
+   "open": 371.44,
+   "close": 363.5,
+   "drop_pct": -2.14
+  },
+  {
+   "symbol": "COIN",
+   "date": "2026-12-16",
+   "open": 87.86,
+   "close": 86.54,
+   "drop_pct": -1.5
+  }
+ ],
+ "queued": [
+  {
+   "symbol": "TSLA",
+   "date": "2026-12-16",
+   "open": 371.44,
+   "close": 363.5,
+   "drop_pct": -2.14,
+   "qty": 22,
+   "order": "89609827-7007-448b-a9f6-da6d577ea812"
+  },
+  {
+   "symbol": "COIN",
+   "date": "2026-12-16",
+   "open": 87.86,
+   "close": 86.54,
+   "drop_pct": -1.5,
+   "qty": 93,
+   "order": "627fec8e-6a6a-4df2-8b4d-73b8cc95d0bf"
+  }
+ ],
  "exits": [],
  "open_positions": [
   {
    "symbol": "BA",
    "qty": "2",
    "entry": 167.0,
-   "price": 150.66,
-   "pnl": -32.68,
-   "pct": -9.78
+   "price": 151.25,
+   "pnl": -31.5,
+   "pct": -9.43
   },
   {
    "symbol": "BTCUSD",
-   "qty": "0.193092975",
-   "entry": 44150.57,
-   "price": 44011.25,
-   "pnl": -26.9,
-   "pct": -0.32
+   "qty": "0.174415219",
+   "entry": 44843.45,
+   "price": 44838.54,
+   "pnl": -0.86,
+   "pct": -0.01
   }
  ],
- "open_orders": 0
+ "open_orders": 2
 }
