@@ -1,8 +1,8 @@
 {
- "time": "2026-12-21T22:16:31.377349+00:00",
- "mode": "exit",
+ "time": "2026-12-22T03:25:44.078913+00:00",
+ "mode": "scan",
  "state": "OK",
- "equity": 79080.33,
+ "equity": 78705.86,
  "market_open": false,
  "next_open": "2026-12-22T09:30:00-05:00",
  "next_close": "2026-12-22T16:00:00-05:00",
@@ -10,26 +10,92 @@
  "universe": 30,
  "max_positions": 5,
  "risk_pct": 10.0,
- "signals": [],
- "queued": [],
+ "signals": [
+  {
+   "symbol": "CRM",
+   "date": "2026-12-21",
+   "open": 159.75,
+   "close": 155.32,
+   "drop_pct": -2.78
+  },
+  {
+   "symbol": "TSLA",
+   "date": "2026-12-21",
+   "open": 401.81,
+   "close": 391.45,
+   "drop_pct": -2.58
+  },
+  {
+   "symbol": "NVDA",
+   "date": "2026-12-21",
+   "open": 144.89,
+   "close": 141.45,
+   "drop_pct": -2.37
+  },
+  {
+   "symbol": "ADBE",
+   "date": "2026-12-21",
+   "open": 206.47,
+   "close": 202.64,
+   "drop_pct": -1.86
+  }
+ ],
+ "queued": [
+  {
+   "symbol": "CRM",
+   "date": "2026-12-21",
+   "open": 159.75,
+   "close": 155.32,
+   "drop_pct": -2.78,
+   "qty": 50,
+   "order": "66d6657c-e2c0-4cfc-89de-de365cbb106d"
+  },
+  {
+   "symbol": "TSLA",
+   "date": "2026-12-21",
+   "open": 401.81,
+   "close": 391.45,
+   "drop_pct": -2.58,
+   "qty": 20,
+   "order": "a01ac59d-8fe4-4255-933c-c2baa31b313d"
+  },
+  {
+   "symbol": "NVDA",
+   "date": "2026-12-21",
+   "open": 144.89,
+   "close": 141.45,
+   "drop_pct": -2.37,
+   "qty": 55,
+   "order": "a80765ed-3143-42ac-b5d5-1c9387062410"
+  },
+  {
+   "symbol": "ADBE",
+   "date": "2026-12-21",
+   "open": 206.47,
+   "close": 202.64,
+   "drop_pct": -1.86,
+   "qty": 38,
+   "order": "833550e4-4180-40f5-a5cc-f6f47ddbf2fc"
+  }
+ ],
  "exits": [],
  "open_positions": [
   {
    "symbol": "BA",
    "qty": "2",
    "entry": 167.0,
-   "price": 160.91,
-   "pnl": -12.18,
-   "pct": -3.65
+   "price": 161.33,
+   "pnl": -11.34,
+   "pct": -3.4
   },
   {
    "symbol": "BTCUSD",
-   "qty": "0.193971771",
-   "entry": 46080.88,
-   "price": 44922.8,
-   "pnl": -224.64,
-   "pct": -2.51
+   "qty": "0.200240261",
+   "entry": 45567.5,
+   "price": 45611.74,
+   "pnl": 8.86,
+   "pct": 0.1
   }
  ],
- "open_orders": 0
+ "open_orders": 4
 }
