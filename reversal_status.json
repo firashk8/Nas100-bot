@@ -1,11 +1,11 @@
 {
- "time": "2026-12-23T20:16:30.913118+00:00",
- "mode": "exit",
+ "time": "2026-12-24T02:50:43.391431+00:00",
+ "mode": "scan",
  "state": "OK",
- "equity": 77336.99,
- "market_open": true,
+ "equity": 76995.45,
+ "market_open": false,
  "next_open": "2026-12-24T09:30:00-05:00",
- "next_close": "2026-12-23T16:00:00-05:00",
+ "next_close": "2026-12-24T13:00:00-05:00",
  "drop_pct": 1.5,
  "universe": 30,
  "max_positions": 5,
@@ -16,11 +16,11 @@
  "open_positions": [
   {
    "symbol": "BTCUSD",
-   "qty": "0.207157229",
-   "entry": 47157.2,
-   "price": 47025.72,
-   "pnl": -27.24,
-   "pct": -0.28
+   "qty": "0.193297582",
+   "entry": 47074.84,
+   "price": 47177.45,
+   "pnl": 19.83,
+   "pct": 0.22
   }
  ],
  "open_orders": 0
