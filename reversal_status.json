@@ -1,77 +1,27 @@
 {
- "time": "2026-12-30T02:52:57.409243+00:00",
- "mode": "scan",
+ "time": "2026-12-30T20:56:28.544415+00:00",
+ "mode": "exit",
  "state": "OK",
- "equity": 67446.48,
- "market_open": false,
- "next_open": "2026-12-30T09:30:00-05:00",
+ "equity": 67255.62,
+ "market_open": true,
+ "next_open": "2026-12-31T09:30:00-05:00",
  "next_close": "2026-12-30T16:00:00-05:00",
  "drop_pct": 1.5,
  "universe": 30,
  "max_positions": 5,
  "risk_pct": 10.0,
- "signals": [
-  {
-   "symbol": "MU",
-   "date": "2026-12-29",
-   "open": 739.08,
-   "close": 712.22,
-   "drop_pct": -3.63
-  },
-  {
-   "symbol": "UBER",
-   "date": "2026-12-29",
-   "open": 60.86,
-   "close": 58.88,
-   "drop_pct": -3.26
-  },
-  {
-   "symbol": "NFLX",
-   "date": "2026-12-29",
-   "open": 64.3,
-   "close": 63.02,
-   "drop_pct": -1.99
-  }
- ],
- "queued": [
-  {
-   "symbol": "MU",
-   "date": "2026-12-29",
-   "open": 739.08,
-   "close": 712.22,
-   "drop_pct": -3.63,
-   "qty": 9,
-   "order": "411de899-c7e4-4854-8806-dce5a29eb8f0"
-  },
-  {
-   "symbol": "UBER",
-   "date": "2026-12-29",
-   "open": 60.86,
-   "close": 58.88,
-   "drop_pct": -3.26,
-   "qty": 114,
-   "order": "3adc7441-ba98-4e57-8c33-b5908400a91f"
-  },
-  {
-   "symbol": "NFLX",
-   "date": "2026-12-29",
-   "open": 64.3,
-   "close": 63.02,
-   "drop_pct": -1.99,
-   "qty": 107,
-   "order": "9246f648-d48c-4bac-857a-ab7c0b8a5d61"
-  }
- ],
+ "signals": [],
+ "queued": [],
  "exits": [],
  "open_positions": [
   {
    "symbol": "BTCUSD",
-   "qty": "0.3627735",
-   "entry": 48035.03,
-   "price": 48032.13,
-   "pnl": -1.05,
-   "pct": -0.01
+   "qty": "0.370311844",
+   "entry": 48172.79,
+   "price": 48277.5,
+   "pnl": 38.78,
+   "pct": 0.22
   }
  ],
- "open_orders": 3
+ "open_orders": 0
 }
