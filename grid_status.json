@@ -1,18 +1,18 @@
 {
- "time": "2026-12-30T02:19:58.330609+00:00",
+ "time": "2026-12-30T02:20:28.874895+00:00",
  "state": "RUNNING",
  "symbol": "BTC/USD",
- "price": 48166.85,
- "bid": 48159.5,
- "ask": 48174.2,
+ "price": 48191.11,
+ "bid": 48186.42,
+ "ask": 48195.8,
  "open_legs": 1,
  "max_legs": 5,
- "floating": -4.63,
+ "floating": 0.96,
  "realized": -315.03,
  "net": -6044.14,
- "net_tally": -319.66,
- "fees_and_slippage": 5724.48,
- "worst_leg_pct": -0.046,
+ "net_tally": -314.08,
+ "fees_and_slippage": 5730.06,
+ "worst_leg_pct": 0.01,
  "wins": 49,
  "losses": 84,
  "legs_opened": 134,
@@ -27,7 +27,7 @@
  "take_profit_pct": 0.08,
  "stop_loss_pct": 0.08,
  "direction": "momentum",
- "seconds_left": 2676,
+ "seconds_left": 2645,
  "legs": [
   {
    "n": 134,
@@ -36,8 +36,8 @@
    "tp": 48220.37,
    "sl": 48143.27,
    "qty": 0.207547,
-   "pnl": -4.63,
-   "pct": -0.046
+   "pnl": 0.96,
+   "pct": 0.01
   }
  ]
 }
