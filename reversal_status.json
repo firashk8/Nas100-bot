@@ -1,144 +1,35 @@
 {
- "time": "2026-12-31T02:53:09.382632+00:00",
- "mode": "scan",
+ "time": "2026-12-31T21:06:07.491705+00:00",
+ "mode": "exit",
  "state": "OK",
- "equity": 67223.15,
+ "equity": 66554.85,
  "market_open": false,
- "next_open": "2026-12-31T09:30:00-05:00",
- "next_close": "2026-12-31T16:00:00-05:00",
+ "next_open": "2027-01-04T09:30:00-05:00",
+ "next_close": "2027-01-04T16:00:00-05:00",
  "drop_pct": 1.5,
  "universe": 30,
  "max_positions": 5,
  "risk_pct": 10.0,
- "signals": [
-  {
-   "symbol": "COIN",
-   "date": "2026-12-30",
-   "open": 97.77,
-   "close": 93.31,
-   "drop_pct": -4.56
-  },
-  {
-   "symbol": "NVDA",
-   "date": "2026-12-30",
-   "open": 140.38,
-   "close": 136.6,
-   "drop_pct": -2.7
-  },
-  {
-   "symbol": "MU",
-   "date": "2026-12-30",
-   "open": 716.56,
-   "close": 698.15,
-   "drop_pct": -2.57
-  },
-  {
-   "symbol": "CRM",
-   "date": "2026-12-30",
-   "open": 156.47,
-   "close": 153.01,
-   "drop_pct": -2.21
-  },
-  {
-   "symbol": "QCOM",
-   "date": "2026-12-30",
-   "open": 164.11,
-   "close": 160.47,
-   "drop_pct": -2.21
-  },
-  {
-   "symbol": "INTC",
-   "date": "2026-12-30",
-   "open": 57.77,
-   "close": 56.54,
-   "drop_pct": -2.12
-  },
-  {
-   "symbol": "SMH",
-   "date": "2026-12-30",
-   "open": 446.99,
-   "close": 437.55,
-   "drop_pct": -2.11
-  },
-  {
-   "symbol": "META",
-   "date": "2026-12-30",
-   "open": 720.67,
-   "close": 705.54,
-   "drop_pct": -2.1
-  },
-  {
-   "symbol": "ARKK",
-   "date": "2026-12-30",
-   "open": 75.97,
-   "close": 74.66,
-   "drop_pct": -1.72
-  },
-  {
-   "symbol": "IWM",
-   "date": "2026-12-30",
-   "open": 266.7,
-   "close": 262.43,
-   "drop_pct": -1.6
-  }
- ],
- "queued": [
-  {
-   "symbol": "COIN",
-   "date": "2026-12-30",
-   "open": 97.77,
-   "close": 93.31,
-   "drop_pct": -4.56,
-   "qty": 72,
-   "order": "d970891d-f39a-4bb5-a76b-f255e3902928"
-  },
-  {
-   "symbol": "NVDA",
-   "date": "2026-12-30",
-   "open": 140.38,
-   "close": 136.6,
-   "drop_pct": -2.7,
-   "qty": 49,
-   "order": "79e78fc3-7de8-4cc5-bd21-f77fb5cf1078"
-  },
-  {
-   "symbol": "MU",
-   "date": "2026-12-30",
-   "open": 716.56,
-   "close": 698.15,
-   "drop_pct": -2.57,
-   "qty": 9,
-   "order": "42e97b39-7f09-48b7-b5bd-71f69b97e4b9"
-  },
-  {
-   "symbol": "CRM",
-   "date": "2026-12-30",
-   "open": 156.47,
-   "close": 153.01,
-   "drop_pct": -2.21,
-   "qty": 43,
-   "order": "f854ab8f-e198-40ba-917c-89dcfc6f36cb"
-  },
-  {
-   "symbol": "QCOM",
-   "date": "2026-12-30",
-   "open": 164.11,
-   "close": 160.47,
-   "drop_pct": -2.21,
-   "qty": 41,
-   "order": "f3fba274-0e97-41f6-bcd6-3f1bc6f89cd4"
-  }
- ],
+ "signals": [],
+ "queued": [],
  "exits": [],
  "open_positions": [
   {
    "symbol": "BTCUSD",
-   "qty": "0.361941601",
-   "entry": 50922.55,
-   "price": 50937.01,
-   "pnl": 5.23,
-   "pct": 0.03
+   "qty": "0.372058888",
+   "entry": 50791.73,
+   "price": 49235.7,
+   "pnl": -578.93,
+   "pct": -3.06
+  },
+  {
+   "symbol": "QCOM",
+   "qty": "32",
+   "entry": 160.0,
+   "price": 158.5,
+   "pnl": -48.0,
+   "pct": -0.94
   }
  ],
- "open_orders": 5
+ "open_orders": 0
 }
