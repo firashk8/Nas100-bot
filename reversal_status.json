@@ -1,8 +1,8 @@
 {
- "time": "2026-12-31T21:06:07.491705+00:00",
- "mode": "exit",
+ "time": "2027-01-01T02:59:35.875454+00:00",
+ "mode": "scan",
  "state": "OK",
- "equity": 66554.85,
+ "equity": 66271.0,
  "market_open": false,
  "next_open": "2027-01-04T09:30:00-05:00",
  "next_close": "2027-01-04T16:00:00-05:00",
@@ -10,26 +10,60 @@
  "universe": 30,
  "max_positions": 5,
  "risk_pct": 10.0,
- "signals": [],
- "queued": [],
+ "signals": [
+  {
+   "symbol": "COIN",
+   "date": "2026-12-31",
+   "open": 96.72,
+   "close": 94.39,
+   "drop_pct": -2.41
+  },
+  {
+   "symbol": "PLTR",
+   "date": "2026-12-31",
+   "open": 214.31,
+   "close": 210.5,
+   "drop_pct": -1.78
+  }
+ ],
+ "queued": [
+  {
+   "symbol": "COIN",
+   "date": "2026-12-31",
+   "open": 96.72,
+   "close": 94.39,
+   "drop_pct": -2.41,
+   "qty": 70,
+   "order": "21277e93-eefb-4223-a45a-0f221a5d52fe"
+  },
+  {
+   "symbol": "PLTR",
+   "date": "2026-12-31",
+   "open": 214.31,
+   "close": 210.5,
+   "drop_pct": -1.78,
+   "qty": 31,
+   "order": "a1288f46-300c-4c8b-afc6-42fe9a6c6ea3"
+  }
+ ],
  "exits": [],
  "open_positions": [
   {
    "symbol": "BTCUSD",
-   "qty": "0.372058888",
-   "entry": 50791.73,
-   "price": 49235.7,
-   "pnl": -578.93,
-   "pct": -3.06
+   "qty": "0.369890048",
+   "entry": 49259.06,
+   "price": 49265.85,
+   "pnl": 2.51,
+   "pct": 0.01
   },
   {
    "symbol": "QCOM",
    "qty": "32",
    "entry": 160.0,
-   "price": 158.5,
-   "pnl": -48.0,
-   "pct": -0.94
+   "price": 157.9,
+   "pnl": -67.2,
+   "pct": -1.31
   }
  ],
- "open_orders": 0
+ "open_orders": 2
 }
